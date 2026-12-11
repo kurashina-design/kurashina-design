@@ -13,6 +13,7 @@ proprietary.
 
 - [Japan Holidays](https://github.com/kurashina-design/japan-holidays) — Japanese national holidays for Java, Node.js, and Python. Java・Node.js・Python で日本の祝日を調べるライブラリ。[Website / ウェブサイト](https://japan-holidays.kurashina.jp/)
 - [Japan Phone](https://github.com/kurashina-design/japan-phone) — Validate, format, and find Japanese phone numbers offline for Java, Node.js, and Python. Java・Node.js・Python で日本の電話番号を判定・整形・抽出するライブラリ。[Website / ウェブサイト](https://japan-phone.kurashina.jp/)
+- [machi-regions](https://github.com/kurashina-design/machi-regions) — Offline data and name search for Japanese prefectures and municipalities for Java, Node.js, and Python, with a local MCP server. Java・Node.js・Python で日本の都道府県・市区町村を調べるオフラインのデータと名前検索のライブラリ。ローカルの MCP サーバー付き。[Website / ウェブサイト](https://machi-regions.kurashina.jp/)
 
 ## Policies and contact / 方針と連絡先
 
